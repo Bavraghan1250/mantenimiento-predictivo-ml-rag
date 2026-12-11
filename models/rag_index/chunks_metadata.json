@@ -1,0 +1,142 @@
+[
+  {
+    "text": "MANUAL TÉCNICO OFICIAL | model2 - Banda Transportadora de Alta Carga | PÁGINA 1\n========================================================================\nSECCIÓN 1: FALLAS MECÁNICAS DE TRACCIÓN, RODILLOS Y TENSIÓN (COMP1 / COMP2)\nEquipo: Banda Transportadora de Alta Carga (Model2).\n- Causa probable ante incremento de vibración (vibration > 47 mm/s) y caída de velocidad angular (rotate < 385 RPM):\n  Desgaste en chumaceras del tambor motriz (comp1), rodillos tensores gripados (comp2) o desalineación de la faja transpor\n- Códigos de error asociados: error1 (sobrecorriente en variador), error2 (deslizamiento de banda detectado).\n- Pasos de verificación e intervención técnica:",
+    "metadata": {
+      "nombre_manual": "Manual_Banda_Transportadora_AltaCarga_Model2.pdf",
+      "modelo_equipo": "model2",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: FALLAS MECÁNICAS DE TRACCIÓN, RODILLOS Y TENSIÓN (COMP1 / COMP2)",
+      "chunk_id": 0
+    }
+  },
+  {
+    "text": "- Pasos de verificación e intervención técnica:\n  1. Activar parada de emergencia, aplicar candado LOTO y verificar energía cero.\n  2. Inspeccionar temperatura superficial de chumaceras comp1 con pirómetro infrarrojo (límite máximo: 75°C).\n  3. Revisar alineación láser entre polea motriz y reductor; reajustar tensores laterales comp2 y lubricar con grasa EP2.\n- Equipos de Protección Personal (EPP) requeridos: Casco de seguridad con barbiquejo, guantes de cuero reforzado, ropa a",
+    "metadata": {
+      "nombre_manual": "Manual_Banda_Transportadora_AltaCarga_Model2.pdf",
+      "modelo_equipo": "model2",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: FALLAS MECÁNICAS DE TRACCIÓN, RODILLOS Y TENSIÓN (COMP1 / COMP2)",
+      "chunk_id": 1
+    }
+  },
+  {
+    "text": "MANUAL TÉCNICO OFICIAL | model2 - Banda Transportadora de Alta Carga | PÁGINA 2\n========================================================================\nSECCIÓN 2: SISTEMA NEUMÁTICO DE FRENADO Y VARIADOR ELÉCTRICO (COMP3 / COMP4)\nEquipo: Banda Transportadora de Alta Carga (Model2).\n- Causa probable ante anomalías de presión neumática (pressure < 82 PSI o > 116 PSI) o picos de voltaje (volt > 190V):\n  Fuga en cilindros neumáticos de desviación/frenado (comp3) o degradación en etapa de potencia del variador de frecuenci\n- Códigos de error asociados: error3 (baja presión en freno neumático), error4 (falla sensor de posición), error5 (sobretensión\n- Pasos de verificación e intervención técnica:",
+    "metadata": {
+      "nombre_manual": "Manual_Banda_Transportadora_AltaCarga_Model2.pdf",
+      "modelo_equipo": "model2",
+      "numero_pagina": 2,
+      "seccion": "SECCIÓN 2: SISTEMA NEUMÁTICO DE FRENADO Y VARIADOR ELÉCTRICO (COMP3 / COMP4)",
+      "chunk_id": 0
+    }
+  },
+  {
+    "text": "- Pasos de verificación e intervención técnica:\n  1. Aislar línea neumática mediante válvula de cierre manual y purgar presión residual.\n  2. Verificar estanqueidad de sellos y mangueras en actuador comp3; reemplazar empaquetaduras dañadas.\n  3. Medir aislamiento entre fases del motor y limpiar disipadores térmicos del gabinete comp4.\n- Equipos de Protección Personal (EPP) requeridos: Guantes dieléctricos Clase 0 (1000V), gafas de seguridad herméticas, c",
+    "metadata": {
+      "nombre_manual": "Manual_Banda_Transportadora_AltaCarga_Model2.pdf",
+      "modelo_equipo": "model2",
+      "numero_pagina": 2,
+      "seccion": "SECCIÓN 2: SISTEMA NEUMÁTICO DE FRENADO Y VARIADOR ELÉCTRICO (COMP3 / COMP4)",
+      "chunk_id": 1
+    }
+  },
+  {
+    "text": "MANUAL TÉCNICO OFICIAL | model1 - Compresor Industrial Tornillo Rotativo | PÁGINA 1\n========================================================================\nSECCIÓN 1: ESPECIFICACIONES Y DIAGNÓSTICO DE VIBRACIÓN Y ROTACIÓN (COMP1 / COMP2)\nEquipo: Compresor Industrial Tornillo Rotativo (Model1).\nParámetros nominales: Voltaje 170V ±15V, Rotación 445 RPM ±50 RPM, Presión 100 PSI ±12 PSI, Vibración < 44 mm/s.\nAnomalía crítica de vibración (vibration > 48 mm/s o pendiente positiva sostenida 24h) junto con caída de rotación (rotate < 3\n- Causa probable: Desalineación del acoplamiento elástico motor-tornillo, desgaste severo en rodamientos del rotor (comp1)",
+    "metadata": {
+      "nombre_manual": "Manual_Compresor_Industrial_Model1.pdf",
+      "modelo_equipo": "model1",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: ESPECIFICACIONES Y DIAGNÓSTICO DE VIBRACIÓN Y ROTACIÓN (COMP1 / COMP2)",
+      "chunk_id": 0
+    }
+  },
+  {
+    "text": "- Códigos de error asociados en controlador: error1 (sobrecarga térmica de motor), error2 (desbalance de eje principal).\n- Pasos de verificación e intervención técnica:\n  1. Detener el compresor mediante parada normal y ejecutar bloqueo/etiquetado (LOTO) en el seccionador principal.\n  2. Verificar tensión y estado físico de correas/acoplamiento flexible en comp1.\n  3. Medir holgura axial de rodamientos con comparador de carátula; reemplazar kit de rodamientos comp1 si supera 0.15 m\n  4. Purgar condensado y verificar nivel de aceite sintético ISO VG 46 antes del rearranque.\n- Equipos de Protección Personal (EPP) requeridos: Casco dieléctrico Clase E, protección auditiva tipo copa (NRR >= 28 dB",
+    "metadata": {
+      "nombre_manual": "Manual_Compresor_Industrial_Model1.pdf",
+      "modelo_equipo": "model1",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: ESPECIFICACIONES Y DIAGNÓSTICO DE VIBRACIÓN Y ROTACIÓN (COMP1 / COMP2)",
+      "chunk_id": 1
+    }
+  },
+  {
+    "text": "MANUAL TÉCNICO OFICIAL | model1 - Compresor Industrial Tornillo Rotativo | PÁGINA 2\n========================================================================\nSECCIÓN 2: ANOMALÍAS DE PRESIÓN DE DESCARGA Y SUMINISTRO ELÉCTRICO (COMP3 / COMP4)\nEquipo: Compresor Industrial Tornillo Rotativo (Model1).\n- Causa probable por sobrepresión (pressure > 118 PSI) o fluctuación de voltaje (volt > 192V o < 148V):\n  Obstrucción en el filtro separador aire-aceite (comp3), válvula reguladora de admisión trabada o falla en el contactor rectific\n- Códigos de error asociados: error3 (alta presión de línea), error4 (falla de válvula solenoide), error5 (fluctuación de tensión)\n- Pasos de verificación e intervención técnica:",
+    "metadata": {
+      "nombre_manual": "Manual_Compresor_Industrial_Model1.pdf",
+      "modelo_equipo": "model1",
+      "numero_pagina": 2,
+      "seccion": "SECCIÓN 2: ANOMALÍAS DE PRESIÓN DE DESCARGA Y SUMINISTRO ELÉCTRICO (COMP3 / COMP4)",
+      "chunk_id": 0
+    }
+  },
+  {
+    "text": "- Pasos de verificación e intervención técnica:\n  1. Despresurizar completamente el tanque separador verificando manómetro en 0 PSI.\n  2. Inspeccionar caída de presión diferencial en el elemento separador comp3; sustituir si delta-P > 12 PSI.\n  3. Comprobar impedancia de bobinas de la válvula de descarga comp4 (valor nominal: 24-28 Ohmios) y ajustar bornes de p\n- Equipos de Protección Personal (EPP) requeridos: Careta facial contra proyección de fluidos a presión, guantes resistentes",
+    "metadata": {
+      "nombre_manual": "Manual_Compresor_Industrial_Model1.pdf",
+      "modelo_equipo": "model1",
+      "numero_pagina": 2,
+      "seccion": "SECCIÓN 2: ANOMALÍAS DE PRESIÓN DE DESCARGA Y SUMINISTRO ELÉCTRICO (COMP3 / COMP4)",
+      "chunk_id": 1
+    }
+  },
+  {
+    "text": "MANUAL TÉCNICO OFICIAL | model4 - Unidad Auxiliar de Bombeo y Potencia | PÁGINA 1\n========================================================================\nSECCIÓN 1: DIAGNÓSTICO INTEGRAL DE ROTACIÓN, PRESIÓN Y VIBRACIÓN (COMP1 - COMP4)\nEquipo: Unidad Auxiliar de Bombeo y Potencia (Model4).\n- Causa probable ante múltiples alertas en 24h (error1 a error5) y tendencia ascendente de vibración o presión:\n  Fatiga mecánica en sello mecánico y eje impulsor (comp1/comp2), obstrucción en línea de impulsión (comp3) o desajuste e\n- Pasos de verificación e intervención técnica:\n  1. Ejecutar protocolo LOTO completo (eléctrico e hidráulico) y verificar ausencia de tensión con multímetro CAT III.",
+    "metadata": {
+      "nombre_manual": "Manual_Estacion_Potencia_Auxiliar_Model4.pdf",
+      "modelo_equipo": "model4",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: DIAGNÓSTICO INTEGRAL DE ROTACIÓN, PRESIÓN Y VIBRACIÓN (COMP1 - COMP4)",
+      "chunk_id": 0
+    }
+  },
+  {
+    "text": "1. Ejecutar protocolo LOTO completo (eléctrico e hidráulico) y verificar ausencia de tensión con multímetro CAT III.\n  2. Inspeccionar sello mecánico comp1 y rodamientos de apoyo comp2; verificar alineación eje-motor.\n  3. Limpiar filtro tipo 'Y' en línea de presión comp3 y reapretar conexiones de control en tablero comp4.\n- Equipos de Protección Personal (EPP) requeridos: Casco dieléctrico, gafas de seguridad, guantes dieléctricos + guantes m",
+    "metadata": {
+      "nombre_manual": "Manual_Estacion_Potencia_Auxiliar_Model4.pdf",
+      "modelo_equipo": "model4",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: DIAGNÓSTICO INTEGRAL DE ROTACIÓN, PRESIÓN Y VIBRACIÓN (COMP1 - COMP4)",
+      "chunk_id": 1
+    }
+  },
+  {
+    "text": "MANUAL TÉCNICO OFICIAL | model3 - Montacargas Automatizado AGV | PÁGINA 1\n========================================================================\nSECCIÓN 1: SISTEMA HIDRÁULICO DE ELEVACIÓN Y BOMBA PRINCIPAL (COMP2 / COMP3)\nEquipo: Montacargas Automatizado AGV (Model3).\n- Causa probable ante caída o pico de presión hidráulica (pressure < 80 PSI o > 120 PSI) y vibración elevada:\n  Cavitación en bomba hidráulica de engranajes (comp3), obstrucción en filtro de retorno o desgaste en cilindros de mástil (c\n- Códigos de error asociados: error2 (vibración en mástil), error3 (presión hidráulica fuera de rango), error4 (desviación de al\n- Pasos de verificación e intervención técnica:",
+    "metadata": {
+      "nombre_manual": "Manual_Montacargas_Automatizado_Model3.pdf",
+      "modelo_equipo": "model3",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: SISTEMA HIDRÁULICO DE ELEVACIÓN Y BOMBA PRINCIPAL (COMP2 / COMP3)",
+      "chunk_id": 0
+    }
+  },
+  {
+    "text": "- Pasos de verificación e intervención técnica:\n  1. Descender completamente las horquillas al suelo, apagar el sistema AGV y desconectar el conector Anderson de batería\n  2. Verificar nivel y viscosidad del fluido hidráulico; inspeccionar filtro de succión por partículas metálicas.\n  3. Realizar prueba de estanqueidad en válvula de alivio comp3 y calibrar presión de trabajo según placa nominal.\n- Equipos de Protección Personal (EPP) requeridos: Lentes de seguridad con protección lateral, guantes de nitrilo de alta res",
+    "metadata": {
+      "nombre_manual": "Manual_Montacargas_Automatizado_Model3.pdf",
+      "modelo_equipo": "model3",
+      "numero_pagina": 1,
+      "seccion": "SECCIÓN 1: SISTEMA HIDRÁULICO DE ELEVACIÓN Y BOMBA PRINCIPAL (COMP2 / COMP3)",
+      "chunk_id": 1
+    }
+  },
+  {
+    "text": "MANUAL TÉCNICO OFICIAL | model3 - Montacargas Automatizado AGV | PÁGINA 2\n========================================================================\nSECCIÓN 2: TRACCIÓN ELÉCTRICA, BATERÍAS Y CONTROLADORES (COMP1 / COMP4)\nEquipo: Montacargas Automatizado AGV (Model3).\n- Causa probable ante caída de voltaje (volt < 145V) o pérdida de velocidad de tracción (rotate < 380 RPM):\n  Desgaste en escobillas/rodamientos del motor de tracción (comp1) o sulfatación/desbalance en celdas y módulo BMS (com\n- Códigos de error asociados: error1 (sobretemperatura motor tracción), error5 (caída crítica de tensión de alimentación).\n- Pasos de verificación e intervención técnica:\n  1. Estacionar el AGV en zona delimitada de mantenimiento y calzar ruedas motrices.",
+    "metadata": {
+      "nombre_manual": "Manual_Montacargas_Automatizado_Model3.pdf",
+      "modelo_equipo": "model3",
+      "numero_pagina": 2,
+      "seccion": "SECCIÓN 2: TRACCIÓN ELÉCTRICA, BATERÍAS Y CONTROLADORES (COMP1 / COMP4)",
+      "chunk_id": 0
+    }
+  },
+  {
+    "text": "1. Estacionar el AGV en zona delimitada de mantenimiento y calzar ruedas motrices.\n  2. Medir tensión en vacío y bajo carga de bancos de potencia comp4; limpiar sulfatación en bornes.\n  3. Inspeccionar encoder y rodamientos del motor de tracción comp1; reemplazar conjunto si presenta juego radial.\n- Equipos de Protección Personal (EPP) requeridos: Guantes dieléctricos aislantes, mandil resistente a ácidos, careta facial y",
+    "metadata": {
+      "nombre_manual": "Manual_Montacargas_Automatizado_Model3.pdf",
+      "modelo_equipo": "model3",
+      "numero_pagina": 2,
+      "seccion": "SECCIÓN 2: TRACCIÓN ELÉCTRICA, BATERÍAS Y CONTROLADORES (COMP1 / COMP4)",
+      "chunk_id": 1
+    }
+  }
+]

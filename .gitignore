@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env
+.config/
+.gradio/
+sample_data/
+drive/
+cloudflared*
+*.log
+*.zip
+data/raw/PdM_telemetry.csv
+data/processed/*.parquet
+models/modelo1_logit_sm.pkl

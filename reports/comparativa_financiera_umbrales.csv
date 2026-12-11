@@ -1,0 +1,3 @@
+Modelo,Umbral_Default,Costo_Default_USD,Umbral_Optimo_T*,Costo_Optimo_USD,Ahorro_USD,Recall_Optimo,Precision_Optimo
+Modelo 1 (Clásica),0.5,15822000.0,0.08,12245550.0,3576450.0,0.585899377418812,0.23577208247283069
+Modelo 2 (Elastic Net),0.5,12358650.0,0.61,12064950.0,293700.0,0.5601548039710584,0.2733730240197085
